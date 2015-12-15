@@ -23,8 +23,20 @@
  `git clone git://github.com/square/rubygems`
 
 * Move to rubygems.org directory (server code)
+
  `cd rubygems.org`
 
 * Install dependencies (this might give some errors, resolve dependencies manually)
+ 
  `bundle install`
 
+### Setup database
+* Run setup script
+
+ `script/setup`
+
+* Edit database configuration
+
+ `sudo vim /config/database.yml
+ Comment out line 4 `host: localhost`
+ Add following line in development section `username: postgres`
