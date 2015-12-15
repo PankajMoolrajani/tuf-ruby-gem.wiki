@@ -35,7 +35,7 @@
 
 `script/setup`
  
- Edit database configuration
+ Edit database configuration in server code
 
  `sudo vim /config/database.yml`
  
@@ -46,3 +46,12 @@
  Add following line in development section 
 
  `username: postgres`
+
+ Edit postgres configuration file
+ 
+ `sudo vim /etc/postgresql/9.3/main/pg_hba.conf`
+
+ Replace all occurrences of peer to trust
+
+ `local   all             postgres                                trust`
+ `local   all             all                                     trust`
