@@ -31,12 +31,18 @@
  `bundle install`
 
 ### Setup database
-* Run setup script
+ Run setup script 
 
- `script/setup`
+`script/setup`
+ 
+ Edit database configuration
 
-* Edit database configuration
+ `sudo vim /config/database.yml`
+ 
+ Comment out line 4 
+ 
+ `host: localhost`
+ 
+ Add following line in development section 
 
- `sudo vim /config/database.yml
- Comment out line 4 `host: localhost`
- Add following line in development section `username: postgres`
+ `username: postgres`
