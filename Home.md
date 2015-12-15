@@ -80,4 +80,4 @@
  
  `rails server`
 
- Check if server is running successfully by navigating to http://localhost:3000
+ Check if server is running successfully by navigating to [http://localhost:3000](http://localhost:3000)
