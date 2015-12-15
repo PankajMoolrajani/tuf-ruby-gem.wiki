@@ -64,3 +64,20 @@
  Run database rake task
 
  `bundle exec rake db:create:all db:drop:all db:setup db:test:prepare --trace`
+
+### Run redis server and test the configurations so far
+
+ `redis-server`
+ 
+ `bundle exec rake`
+
+### Importing gems into postgres database
+ 
+ `bundle exec rake gemcutter:import:process vendor/cache`
+
+### Run rubygems.org server
+ move to rubygems.org directory and run the following command
+ 
+ `rails server`
+
+ Check if server is running successfully by navigating to http://localhost:3000
