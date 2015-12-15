@@ -81,3 +81,22 @@
  `rails server`
 
  Check if server is running successfully by navigating to [http://localhost:3000](http://localhost:3000)
+
+### TUF Bootstrap
+ Navigate to rubygems.org (server code)
+ 
+ `export PATH=$PATH:script/tuf`
+
+ Add this path to sudoers list also 
+ 
+ `sudo vim /etc/sudoers`
+
+ Copy key.rb and serialize.rb into rubygems.org/app/models/tuf from client code(rubygems)
+
+ `sudo cp rubygems/lib/rubygems/tuf/key.rb rubygems.org/app/models/tuf`
+
+ `sudo cp rubygems/lib/rubygems/tuf/serialize.rb rubygems.org/app/models/tuf`
+
+ Edit rubygems.org/app/models/tuf/key.rb file
+
+ replace `module Gem::TUF` with `module Tuf`
