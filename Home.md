@@ -54,4 +54,13 @@
  Replace all occurrences of peer to trust
 
  `local   all             postgres                                trust`
+
  `local   all             all                                     trust`
+
+ Restart postgres server
+
+ `sudo /etc/init.d/postgresql restart`
+
+ Run database rake task
+
+ `bundle exec rake db:create:all db:drop:all db:setup db:test:prepare --trace`
