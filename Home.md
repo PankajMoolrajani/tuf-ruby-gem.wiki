@@ -104,3 +104,14 @@
  Add following line in beginning of file rubygems.org/script/tuf/tuf-bootstrap
 
  `require 'tuf/key'`
+
+ Generate TUF keys, make sure you are on rubygems.org directory
+ 
+ `tuf-dev-bootstrap config/keys config/tuf`
+
+
+### Push a gem
+
+ After running the server and rake jobs:work, upload new gem with following command
+
+ `RUBYGEMS_HOST=http://localhost:3000 gem push mygem.gem`
