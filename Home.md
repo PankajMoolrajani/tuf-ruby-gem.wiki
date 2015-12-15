@@ -97,6 +97,10 @@
 
  `sudo cp rubygems/lib/rubygems/tuf/serialize.rb rubygems.org/app/models/tuf`
 
- Edit rubygems.org/app/models/tuf/key.rb file
+ Edit rubygems.org/app/models/tuf/key.rb and rubygems.org/app/models/tuf/serialize.rb file
 
  replace `module Gem::TUF` with `module Tuf`
+
+ Add following line in beginning of file rubygems.org/script/tuf/tuf-bootstrap
+
+ `require 'tuf/key'`
