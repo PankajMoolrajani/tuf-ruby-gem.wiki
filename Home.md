@@ -1,32 +1,32 @@
 ### Setting Up Environment
-* Install ruby 1.9
+ Install ruby 1.9
 
   `apt-get install ruby1.9`
-* Install gem bundler
+ Install gem bundler
 
   `gem install bundler`
-* Install redis server 
+ Install redis server 
 
   `apt-get install redis-server`
-* Install postgresql database server
+ Install postgresql database server
 
   `apt-get install postgresql postgresql-server-dev-all`
 
 
 ### Get the code
-* Clone rubygems.org server code
+ Clone rubygems.org server code
 
  `git clone git://github.com/square/rubygems.org`
 
-* Clone rubygems client code inside same directory as server code
+ Clone rubygems client code inside same directory as server code
 
  `git clone git://github.com/square/rubygems`
 
-* Move to rubygems.org directory (server code)
+ Move to rubygems.org directory (server code)
 
  `cd rubygems.org`
 
-* Install dependencies (this might give some errors, resolve dependencies manually)
+ Install dependencies (this might give some errors, resolve dependencies manually)
  
  `bundle install`
 
